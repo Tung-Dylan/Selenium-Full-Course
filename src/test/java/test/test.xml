@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<suite name="Selenium Test Suite" parallel="tests" thread-count="3">
+    <test name="Title Vertification with Chrome">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="test.grid"/>
+        </classes>
+    </test>
+
+    <test name="Title Vertification with Edge">
+        <parameter name="browser" value="edge"/>
+        <classes>
+            <class name="test.grid"/>
+        </classes>
+    </test>
+
+    <test name="Title Vertification with Firefox">
+        <parameter name="browser" value="firefox"/>
+        <classes>
+            <class name="test.grid"/>
+        </classes>
+    </test>
+</suite>
